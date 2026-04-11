@@ -2,7 +2,7 @@ import { REVIEWS } from "../constants"
 
 const Review = () => {
   return (
-    <section className="max-w-7xl mx-auto border-b-2" id="review">
+    <section className="max-w-7xl mx-auto border-b-2" id="reviews">
         <div className="my-20">
             <h2 className="text-xl lg:text-3xl tracking-tight text-center uppercase mb-12">
               Reviews</h2>
