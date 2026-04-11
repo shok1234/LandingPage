@@ -1,6 +1,6 @@
 import { useState } from "react";
 import logo from "../assets/logo.webp";
-import LINKS from "../constants";
+import {LINKS} from "../constants";
 import { RiCloseLine, RiMenu3Line } from "react-icons/ri";
 const Navbar = () => {
     const[isOpen,setisOpen]=useState(false);
